@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/produitsdb
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  sql:
+    init:
+      mode: always
+  cache:
+    type: redis
+  redis:
+    host: localhost
+    port: 6379
+  doc:
+    enabled: true
+server:
+  port: 8091
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
